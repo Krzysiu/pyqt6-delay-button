@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyqt6-delay-button"
+version = "0.1.0"
+description = "PyQt6 hold-to-confirm button with a customizable progress overlay"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["PyQt6>=6.0"]
+
+[tool.setuptools]
+py-modules = ["delay_button"]
